@@ -35,7 +35,7 @@
 ## 4.5. Box Model và Position
 
 - [x] box-sizing, .container, .card
-- [ ] .badge, header dính
+- [x] .badge, header dính
 
 ## 4.6. Flexbox
 
